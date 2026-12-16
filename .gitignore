@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
+.preppal/
+.preppal-models/
+
+# Local planning notes
+/01-app-research.md
+/02-weekly-prep.md
+/03-system-design.md
